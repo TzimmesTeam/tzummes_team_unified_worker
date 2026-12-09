@@ -1,0 +1,13 @@
+//
+// Created by Leonid on 12/9/2026.
+//
+
+#ifndef TZUMMES_TEAM_UNIFIED_WORKER2_WORKER_H
+#define TZUMMES_TEAM_UNIFIED_WORKER2_WORKER_H
+
+
+class worker {
+};
+
+
+#endif //TZUMMES_TEAM_UNIFIED_WORKER2_WORKER_H
